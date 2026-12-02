@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using RimWorld;
 using Verse;
 
@@ -36,14 +37,14 @@ public class PlaceWorker_AYWaterGrower : PlaceWorker
         }
 
         var list = map.thingGrid.ThingsListAt(loc);
-        foreach (var thingy in list)
+        foreach (var thingy in list.Select(t => t.def))
         {
-            if (thingy.def.IsBlueprint || thingy.def.IsFrame)
+            if (thingy.IsBlueprint || thingy.IsFrame)
             {
                 return false;
             }
 
-            switch (thingy.def.category)
+            switch (thingy.category)
             {
                 case ThingCategory.Plant:
                 case ThingCategory.Building:

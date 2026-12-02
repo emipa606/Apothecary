@@ -1,3 +1,4 @@
+using System.Linq;
 using Verse;
 
 namespace Apothecary;
@@ -18,18 +19,18 @@ public class PlaceWorker_Candle : PlaceWorker
         }
 
         var list = map.thingGrid.ThingsListAt(loc);
-        foreach (var thingy in list)
+        foreach (var thingy in list.Select(t => t.def))
         {
-            if (thingy.def.IsBlueprint || thingy.def.IsFrame)
+            if (thingy.IsBlueprint || thingy.IsFrame)
             {
                 return false;
             }
 
-            switch (thingy.def.category)
+            switch (thingy.category)
             {
                 case ThingCategory.Plant:
-                case ThingCategory.Building when thingy.def.surfaceType != SurfaceType.Item &&
-                                                 thingy.def.surfaceType != SurfaceType.Eat:
+                case ThingCategory.Building when thingy.surfaceType != SurfaceType.Item &&
+                                                 thingy.surfaceType != SurfaceType.Eat:
                 case ThingCategory.Item:
                     return false;
             }

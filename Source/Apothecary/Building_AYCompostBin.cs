@@ -21,9 +21,9 @@ public class Building_AYCompostBin : Building
         Scribe_Values.Look(ref fermentTicks, "fermentTicks");
     }
 
-    public override void SpawnSetup(Map currentGame, bool respawningAfterLoad)
+    public override void SpawnSetup(Map map, bool respawningAfterLoad)
     {
-        base.SpawnSetup(currentGame, respawningAfterLoad);
+        base.SpawnSetup(map, respawningAfterLoad);
         compostBinComp = GetComp<CompAYCompostBin>();
     }
 

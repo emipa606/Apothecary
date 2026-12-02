@@ -88,15 +88,7 @@ public static class AYPlantUtility
                 return false;
         }
 
-        foreach (var researchProjectDef in plantResearch)
-        {
-            if (researchProjectDef.defName.StartsWith("AYHerbs"))
-            {
-                return true;
-            }
-        }
-
-        return false;
+        return plantResearch.Any(project => project.defName.StartsWith("AYHerbs"));
     }
 
     private static float getAddYield(Pawn pawn, Plant plant, float yield)

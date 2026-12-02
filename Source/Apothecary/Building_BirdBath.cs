@@ -34,7 +34,7 @@ public class Building_BirdBath : Building_Art
 
             var IDef = (from x in DefDatabase<InspirationDef>.AllDefsListForReading
                 where x.Worker.InspirationCanOccur(p)
-                select x).RandomElementByWeightWithFallback(x => x.Worker.CommonalityFor(p));
+                select x).RandomElementByWeightWithFallback(x => x != null ? x.Worker.CommonalityFor(p) : 0f);
             p.mindState.inspirationHandler.TryStartInspiration(IDef);
         }
     }

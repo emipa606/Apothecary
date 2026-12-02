@@ -6,4 +6,229 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="Apothecary/Apothecary.csproj" />
+  <Folder Name="/XML/1.7/Defs/Drugs/Tonics/">
+    <File Path="../1.7/Defs/Drugs/Tonics/Defs_FluTonic.xml" />
+    <File Path="../1.7/Defs/Drugs/Tonics/Defs_WillowTonic.xml" />
+    <File Path="../1.7/Defs/Drugs/Tonics/Defs_WormwoodTonic.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/">
+    <File Path="../1.7/Defs/Buildings/Defs_AYBuildingBase.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Recipes/">
+    <File Path="../1.7/Defs/Recipes/Defs_ClothesWashing.xml" />
+    <File Path="../1.7/Defs/Recipes/Defs_DestroyProducts.xml" />
+    <File Path="../1.7/Defs/Recipes/Defs_PlasterArt.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Drugs/Salts/">
+    <File Path="../1.7/Defs/Drugs/Salts/Defs_AYSmellingSalts.xml" />
+    <File Path="../1.7/Defs/Drugs/Salts/Defs_AYStomachSalts.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Products/Powders/">
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYCinchonaPowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYGarlicPowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYGingerPowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYGinkgoPowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYGinsengPowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYHenbanePowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYKalePowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYNettlePowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYTurmericPowder.xml" />
+    <File Path="../1.7/Defs/Items/Products/Powders/Defs_AYWhiteWillowPowder.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Resources/">
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYAloeLeaves.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYBelladonnaBerries.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYCinchonaBark.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYGarlicBulb.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYGingerRoot.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYGinkgoLeaves.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYGinkgoSeeds.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYGinsengRoot.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYHenbaneLeaves.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYKaleLeaves.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYLavenderFlowers.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYNettleLeaves.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYStarAniseFlowers.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYStJohnsWortFlowers.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYTurmericRoot.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYWhiteWillowBark.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYWormwoodLeaves.xml" />
+    <File Path="../1.7/Defs/Items/Resources/Defs_AYYarrowMaterial.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Products/Misc/">
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYAbsinthe.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYAmmoniaWater.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYCalciumCarbonate.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYCharcoal.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYCompost.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYPotash.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYPottingMix.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYPreserveMix.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYSalAmmoniac.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYSalt.xml" />
+    <File Path="../1.7/Defs/Items/Products/Misc/Defs_AYTallow.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/PotashBarrel/">
+    <File Path="../1.7/Defs/Buildings/PotashBarrel/Defs_AYPotashBarrel.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Medicine/">
+    <File Path="../1.7/Defs/Medicine/Defs_AYMedicine.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Equipment/AYSalt_Bucket/">
+    <File Path="../1.7/Defs/Items/Equipment/AYSalt_Bucket/AYSalt_Bucket.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Plants/">
+    <File Path="../1.7/Defs/Plants/Defs_AYAloeVera.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYBelladonna.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYCinchona.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYGarlic.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYGinger.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYGinkgoBiloba.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYGinseng.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYHenbane.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYKale.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYLavender.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYNettle.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYPlantsBase.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYStarAnise.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYStJohnsWort.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYTurmeric.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYWhiteWillow.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYWormwood.xml" />
+    <File Path="../1.7/Defs/Plants/Defs_AYYarrow.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Products/Oils/">
+    <File Path="../1.7/Defs/Items/Products/Oils/Defs_AYAloeOil.xml" />
+    <File Path="../1.7/Defs/Items/Products/Oils/Defs_AYHenbaneOil.xml" />
+    <File Path="../1.7/Defs/Items/Products/Oils/Defs_AYLavenderOil.xml" />
+    <File Path="../1.7/Defs/Items/Products/Oils/Defs_AYStarAniseOil.xml" />
+    <File Path="../1.7/Defs/Items/Products/Oils/Defs_AYStJohnsWortOil.xml" />
+    <File Path="../1.7/Defs/Items/Products/Oils/Defs_AYWormwoodOil.xml" />
+    <File Path="../1.7/Defs/Items/Products/Oils/Defs_AYYarrowOil.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Research/">
+    <File Path="../1.7/Defs/Research/Defs_ResearchAY.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/AYBrazier/">
+    <File Path="../1.7/Defs/Buildings/AYBrazier/Defs_AYBrazier.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/WaterGrower/">
+    <File Path="../1.7/Defs/Buildings/WaterGrower/Defs_AYWaterGrower.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/WashingTub/">
+    <File Path="../1.7/Defs/Buildings/WashingTub/Defs_AYWashingTub.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Equipment/">
+    <File Path="../1.7/Defs/Items/Equipment/Defs_AYFilthBase.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/HerbBox/">
+    <File Path="../1.7/Defs/Buildings/HerbBox/Defs_AYHerbBox.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/PreserveBarrel/">
+    <File Path="../1.7/Defs/Buildings/PreserveBarrel/Defs_AYPreserveBarrel.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Drugs/">
+    <File Path="../1.7/Defs/Drugs/Defs_AYDrugsBase.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Equipment/AYWoodAsh_Bucket/">
+    <File Path="../1.7/Defs/Items/Equipment/AYWoodAsh_Bucket/AYWoodAsh_Bucket.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Drugs/Ointments/">
+    <File Path="../1.7/Defs/Drugs/Ointments/Defs_AYAloeCream.xml" />
+    <File Path="../1.7/Defs/Drugs/Ointments/Defs_AYLavenderBalm.xml" />
+    <File Path="../1.7/Defs/Drugs/Ointments/Defs_AYLavenderSoap.xml" />
+    <File Path="../1.7/Defs/Drugs/Ointments/Defs_AYScarCream.xml" />
+    <File Path="../1.7/Defs/Drugs/Ointments/Defs_AYYarrowCream.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Drugs/Elixirs/">
+    <File Path="../1.7/Defs/Drugs/Elixirs/Defs_ElixirCalming.xml" />
+    <File Path="../1.7/Defs/Drugs/Elixirs/Defs_ElixirInciting.xml" />
+    <File Path="../1.7/Defs/Drugs/Elixirs/Defs_ElixirLucidity.xml" />
+    <File Path="../1.7/Defs/Drugs/Elixirs/Defs_ElixirSoothing.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Categories/">
+    <File Path="../1.7/Defs/Categories/Defs_AYCategories.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/Vanilla_Charcoal/">
+    <File Path="../1.7/Defs/Buildings/Vanilla_Charcoal/Defs_Vanilla_Charcoal.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/Candle/">
+    <File Path="../1.7/Defs/Buildings/Candle/Defs_AYCandles.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/CompostBarrel/">
+    <File Path="../1.7/Defs/Buildings/CompostBarrel/Defs_AYCompostBarrel.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/ApothecaryTable/">
+    <File Path="../1.7/Defs/Buildings/ApothecaryTable/Defs_AYApothecaryTable.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/CastArtTable/">
+    <File Path="../1.7/Defs/Buildings/CastArtTable/Defs_AYCastArtTable.xml" />
+    <File Path="../1.7/Defs/Buildings/CastArtTable/Defs_AYLargeCastArtTable.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/AYPassiveCooler/">
+    <File Path="../1.7/Defs/Buildings/AYPassiveCooler/Defs_AYPassiveCooler.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/CharcoalKiln/">
+    <File Path="../1.7/Defs/Buildings/CharcoalKiln/Defs_AYCharcoalKiln.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Apparel/">
+    <File Path="../1.7/Defs/Items/Apparel/Defs_AYapothecary.xml" />
+    <File Path="../1.7/Defs/Items/Apparel/Defs_AYHerbalist.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Drugs/Teas/">
+    <File Path="../1.7/Defs/Drugs/Teas/Defs_AYGingerTea.xml" />
+    <File Path="../1.7/Defs/Drugs/Teas/Defs_AYGinsengTea.xml" />
+    <File Path="../1.7/Defs/Drugs/Teas/Defs_AYHenbaneTea.xml" />
+    <File Path="../1.7/Defs/Drugs/Teas/Defs_AYKaleTea.xml" />
+    <File Path="../1.7/Defs/Drugs/Teas/Defs_AYNettleTea.xml" />
+    <File Path="../1.7/Defs/Drugs/Teas/Defs_AYQuinineTea.xml" />
+    <File Path="../1.7/Defs/Drugs/Teas/Defs_AYTurmericTea.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Items/Products/Textiles/">
+    <File Path="../1.7/Defs/Items/Products/Textiles/Defs_AYNettleHemp.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/owlchemist.simplefxsmoke.xml" />
+    <File Path="../1.7/Patches/Patch_CamouflageandStealth.xml" />
+    <File Path="../1.7/Patches/Patch_DO_AYDrugs.xml" />
+    <File Path="../1.7/Patches/Patch_ElectricStoneTable.xml" />
+    <File Path="../1.7/Patches/Patches_Atlas_Materials.xml" />
+    <File Path="../1.7/Patches/Patches_Coal.xml" />
+    <File Path="../1.7/Patches/Patches_Dubs_Bad_Hygiene.xml" />
+    <File Path="../1.7/Patches/Patches_Fermenter.xml" />
+    <File Path="../1.7/Patches/Patches_Gloomy.xml" />
+    <File Path="../1.7/Patches/Patches_Immunities.xml" />
+    <File Path="../1.7/Patches/Patches_Industrialisation.xml" />
+    <File Path="../1.7/Patches/Patches_KMoreStones.xml" />
+    <File Path="../1.7/Patches/Patches_LotRims.xml" />
+    <File Path="../1.7/Patches/Patches_LTS_Ammo.xml" />
+    <File Path="../1.7/Patches/Patches_LWM_Deep_Storage_AY.xml" />
+    <File Path="../1.7/Patches/Patches_Medieval_Times.xml" />
+    <File Path="../1.7/Patches/Patches_MS.xml" />
+    <File Path="../1.7/Patches/Patches_PreservingBarrel.xml" />
+    <File Path="../1.7/Patches/Patches_Remote_Tech.xml" />
+    <File Path="../1.7/Patches/Patches_RFF.xml" />
+    <File Path="../1.7/Patches/Patches_RimOverhaul.xml" />
+    <File Path="../1.7/Patches/Patches_RimPlas.xml" />
+    <File Path="../1.7/Patches/Patches_SD_Medic_Addons.xml" />
+    <File Path="../1.7/Patches/Patches_Seeds_Please.xml" />
+    <File Path="../1.7/Patches/Patches_SI_SIR.xml" />
+    <File Path="../1.7/Patches/Patches_Simply_Coal_WMD.xml" />
+    <File Path="../1.7/Patches/Patches_SmokedMeat.xml" />
+    <File Path="../1.7/Patches/Patches_Tribal_Signalfire.xml" />
+    <File Path="../1.7/Patches/Patches_Vanilla.xml" />
+    <File Path="../1.7/Patches/Patches_VFE.xml" />
+    <File Path="../1.7/Patches/Patches_VG_Salt.xml" />
+    <File Path="../1.7/Patches/Patches_VG.xml" />
+    <File Path="../1.7/Patches/Patches_Z_Charcoal.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Drugs/Smokes/">
+    <File Path="../1.7/Defs/Drugs/Smokes/Defs_AYHenbaneJoint.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/AYLanguageData.xml" />
+  </Folder>
 </Solution>

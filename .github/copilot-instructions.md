@@ -1,45 +1,109 @@
-# GitHub Copilot Instructions for Apothecary (Continued)
+# GitHub Copilot Instructions for Apothecary (Continued) RimWorld Mod
 
 ## Mod Overview and Purpose
 
-**Apothecary (Continued)** is a RimWorld mod designed to enhance gameplay by introducing herbal remedies and medicinal preparations suitable for the Neolithic and Medieval epochs. It serves as a bridge before transitioning into more technical medical supplements typical of the industrial period, making it ideal for players interested in a fantasy or early epochs theme. While less potent than industrial-era medicines, these herbal solutions are effective, providing variety and depth to early-game medical systems.
+**Apothecary (Continued)** is an herbal remedies mod that brings medieval and neolithic era medicine to RimWorld. It offers a variety of medicinal preparations and remedies suitable for earlier technological epochs. This mod can be used independently or alongside other mods that limit gameplay to earlier time periods or fit a "fantasy" theme. It provides a realistic take on herbal medicine and integrates with several other popular RimWorld mods.
 
 ## Key Features and Systems
 
-- **Herbal Remedies and Medicines**: Integrates various herbal treatments suitable for Neolithic and Medieval settings, effectively managing player colonists' health needs in early game settings.
-- **Research Projects**: Introduces new research options in their own tab, simplifying the management of new technologies and methodologies.
-- **Integration with Other Mods**: Offers compatibility with a variety of mods by leveraging charcoal as a functional resource across multiple systems.
-- **Charcoal Economy**: Implementations for creating and using charcoal in kilns and various production processes, enhancing the crafting and resource management experience.
-- **Seeds Please Support**: New textures for seeds are available when used in conjunction with the Seeds Please mod, thanks to community contributions.
+- **Herbal Remedies**: Offers a broad range of medicinal preparations for various illnesses and conditions.
+- **Research Tree**: Includes several research projects focusing on herbal medicine.
+- **Mod Options**: Allows users to customize the use of bandages and the base cost of research projects.
+- **Compatibility**: Works with numerous other RimWorld mods to enhance gameplay realism and functionality.
+- **Mid-Game Compatibility**: Can be loaded and removed mid-save game.
 
 ## Coding Patterns and Conventions
 
-- **Class Naming**: Classes use a prefix of 'AY' for swift identification, e.g., `AYCureUtility`, `AYWashUtility`.
-- **Methods**: Consistent method naming conventions are used with 'VerbNoun' structure, ensuring clarity in method functionality, e.g., `SetTicksToCure`, `TryHealRandomOldWound`.
-- **Access Modifiers**: Predominantly uses `public` and `internal` access modifiers to define class and method visibility.
-- **Static Classes**: Utilized for utility functions where instance state is unnecessary, improving efficiency and reducing overhead where possible.
+- **Namespace**: Use `Apothecary` or `AY` as the primary namespace.
+- **File Organization**: Group related classes and files into logical directories, such as `Source/Apothecary/Utilities`, `Source/Apothecary/Defs`, etc.
+- **Naming Conventions**: Use PascalCase for class names and camelCase for method names.
+- **Comments and Documentation**: Write clear and concise comments, especially for public methods and complex logic.
+- **Error Handling**: Implement robust error handling and logging for debugging.
 
 ## XML Integration
 
-- **Defining Items and Recipes**: Integrate new items and plant definitions through XML files, allowing patching and extension without altering base game files.
-- **Patch Integration**: Using XML patches to merge added functionality like seed definitions, charcoal production methods, and disease treatments seamlessly with the game's core mechanics.
+Apothecary heavily relies on XML files for defining game objects, such as buildings, items, and recipes. Here are some key XML files and their purposes:
+
+- **Defs_AYApothecaryTable.xml**: Defines the Apothecary Table building, including work givers and stat definitions.
+- **Defs_AYBuildingBase.xml**: Contains base definitions for various buildings used in the mod.
+- **Defs_AYHerbBox.xml**: Defines the Herb Box building.
+- **Defs_AYBrazier.xml**: Defines the Brazier building.
+- **Defs_AYPotashBarrel.xml**: Defines the Potash Barrel building.
+
+### Example XML Definition
+
+xml
+<ThingDef>
+  <defName>ApothecaryTable</defName>
+  <label>Apothecary Table</label>
+  <description>A table used for making herbal remedies.</description>
+  <category>Building</category>
+  <statBases>
+    <WorkToMake>100</WorkToMake>
+    <MarketValue>50</MarketValue>
+  </statBases>
+  <workTags>
+    <WorkTags>Medical</WorkTags>
+  </workTags>
+</ThingDef>
+
 
 ## Harmony Patching
 
-- **Patch Structure**: Uses 'prepatch' and 'postpatch' classes to integrate new mechanics without altering existing game code.
-- **Class Implementation**: Observes classes like `AYFoodUtility_AddFoodPoisoningHediff_prepatch` and `HealthAIUtility_FindBestMedicine_PostPatch` to enhance or modify existing game logic.
-- **Dynamic Features**: Offers flexible adjustments with patch methods, ensuring compatibility with updates and other mods while minimizing conflicts.
+Apothecary uses Harmony for patching existing RimWorld game code. Harmony is a powerful tool for modders to modify game behavior without editing the original source code.
+
+### Example Harmony Patch
+
+csharp
+using HarmonyLib;
+using RimWorld;
+using UnityEngine;
+
+namespace Apothecary
+{
+    [HarmonyPatch(typeof(Pawn_Medical), nameof(Pawn_Medical.TendToInjuries))]
+    public static class Pawn_Medical_TendToInjuries_Patch
+    {
+        [HarmonyPostfix]
+        public static void Postfix(Pawn_Medical __instance)
+        {
+            // Custom logic for tending to injuries
+            Log.Message("Apothecary patch applied: Tending to injuries with custom logic.");
+        }
+    }
+}
+
 
 ## Suggestions for Copilot
 
-1. **Prompt for Class Extensions**: When suggesting new features, Copilot could recommend appropriate class extensions and method additions, ensuring alignment with existing naming conventions and structures.
-2. **XML Patch Suggestions**: Provide templates for new XML patches tailored to items and recipes, streamlining the integration of new elements.
-3. **Harmony Patching Queries**: Help outline potential Harmony patches by suggesting 'prefix' and 'postfix' methods for modding specific game logic, particularly in older epochs-related content.
-4. **Error Handling**: Suggest robust error handling paradigms for methods interacting with crucial gameplay elements like medicine and research utility.
-5. **Compatibility Advisories**: Highlight code blocks or XML patches that intersect with other mods, prompting validations for versions and compatibility.
+1. **Useful Templates**: Provide XML templates for defining new game objects, such as buildings, items, and recipes.
+2. **Harmony Patch Examples**: Include examples of Harmony patches for common modding tasks, such as modifying game behavior or adding new features.
+3. **Coding Standards**: Reference coding standards and conventions used in Apothecary to ensure consistency.
+4. **Common Utilities**: Provide utility classes and methods commonly used in Apothecary, such as for handling filth, curing diseases, and adding hediffs.
+5. **Integration with Other Mods**: Suggest how to integrate Apothecary with popular RimWorld mods, such as Medical Supplements, Diseases Overhauled, and Seeds Please.
 
-By leveraging the above patterns and suggestions, developers can ensure efficient utilization of GitHub Copilot for the continued development and enhancement of the Apothecary mod in RimWorld.
+By following these guidelines, modders can contribute effectively to the Apothecary (Continued) project and enhance the mod's functionality and compatibility with other RimWorld mods.
 
-## Closing Notes
+## Project Solution Guidelines
+- Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
+- Use these in-solution XML files as the primary files for reference and modification.
+- The `.github/copilot-instructions.md` file is included in the solution under the `.github` solution folder, so it should be read/modified from within the solution instead of using paths outside the solution. Update this file once only, as it and the parent-path solution reference point to the same file in this workspace.
+- When making functional changes in this mod, ensure the documented features stay in sync with implementation; use the in-solution `.github` copy as the primary file.
+- In the solution is also a project called Assembly-CSharp, containing a read-only version of the decompiled game source, for reference and debugging purposes.
+- For any new documentation, update this copilot-instructions.md file rather than creating separate documentation files.
 
-For further details, refer to the [Apothecary Notes PDF](#) and explore cross-mod synergies and additional content that enhances the gameplay experience. Your contributions towards refining the early epochs of RimWorld are valuable, welcome, and appreciated under the Creative Commons CC BY-NC-SA 4.0 License.
+
+## Temporary files
+
+- Do not create temporary files, build output, test artifacts, or Copilot session
+  folders inside the mod root.
+- Store temporary artifacts under `%USERPROFILE%\CopilotTemp\[modname]`.
+- Direct build and test output there as well, without changing project settings.
+- Clean up task-specific temporary artifacts when finished.
+
+## Hard rules (must follow)
+- Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
+- Prefer minimal reads: read only the smallest code region needed (around the suspicious lines).
+- When mentioning SonarQube issues, automatically use the SonarQube MCP service to fetch and address issues instead of making inferred fixes without querying SonarQube first.
+- When mentioning the rimworld log, automatically use the Rimworld MCP service to fetch the log.
+

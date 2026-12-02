@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Apothecary.WoundHealed>{PAWN_labelShort}'的 {2} 已经被{0}治愈</Apothecary.WoundHealed>
   <!-- Composting -->
@@ -13,4 +13,5 @@
   <AY.ResPct>研究的相对成本%。</AY.ResPct>
   <AY.ResTip>注意这些变化只有在RimWorld重新启动时才会生效。</AY.ResTip>
   <AY.ResWarn>(警告：增加百分比将意味着使用以前的数值，研究将变得不完整)。</AY.ResWarn>
+  <!--  Settings -->
 </LanguageData>

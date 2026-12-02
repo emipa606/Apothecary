@@ -2,7 +2,7 @@ using Verse;
 
 namespace Apothecary;
 
-public class AYBitsUtility
+public static class AYBitsUtility
 {
     internal const string ChunkGranite = "ChunkGranite";
 
@@ -452,12 +452,9 @@ public class AYBitsUtility
                     {
                         if (num != 2104149328U)
                         {
-                            if (num == 2223887258U)
+                            if (num == 2223887258U && defName == "ChunkSovite")
                             {
-                                if (defName == "ChunkSovite")
-                                {
-                                    isBitsSource = true;
-                                }
+                                isBitsSource = true;
                             }
                         }
                         else if (defName == "ChunkRhyolite")
@@ -478,12 +475,9 @@ public class AYBitsUtility
                     }
                     case <= 2723944204U when num != 2277173191U:
                     {
-                        if (num == 2723944204U)
+                        if (num == 2723944204U && defName == "ChunkClayStone")
                         {
-                            if (defName == "ChunkClayStone")
-                            {
-                                isBitsSource = true;
-                            }
+                            isBitsSource = true;
                         }
 
                         break;
@@ -503,12 +497,9 @@ public class AYBitsUtility
                         {
                             if (num != 3027871598U)
                             {
-                                if (num == 3134642644U)
+                                if (num == 3134642644U && defName == "ChunkGranite")
                                 {
-                                    if (defName == "ChunkGranite")
-                                    {
-                                        isBitsSource = true;
-                                    }
+                                    isBitsSource = true;
                                 }
                             }
                             else if (defName == "ChunkGreenGabbro")

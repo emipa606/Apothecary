@@ -57,14 +57,7 @@ public class HediffComp_AYCure : HediffComp
             return;
         }
 
-        var immunitiesAsCure = 0;
-        foreach (var s in immunities)
-        {
-            if (s != "MSCondom_High")
-            {
-                immunitiesAsCure++;
-            }
-        }
+        var immunitiesAsCure = immunities.Count(immunitiy => immunitiy != "MSCondom_High");
 
         if (immunitiesAsCure <= 0)
         {

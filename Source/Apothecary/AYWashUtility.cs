@@ -6,7 +6,7 @@ using Verse.AI;
 
 namespace Apothecary;
 
-public class AYWashUtility
+public static class AYWashUtility
 {
     public static Thing AyWashApparel(ref Thing ingredient, Map map, bool loseQual)
     {

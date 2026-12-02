@@ -4,7 +4,7 @@ using Verse;
 namespace Apothecary;
 
 [DefOf]
-public class AYResearch
+public static class AYResearch
 {
     public static ResearchProjectDef AYHerbsYield;
 

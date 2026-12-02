@@ -6,9 +6,9 @@ namespace Apothecary;
 
 public class HediffComp_AYRegen : HediffComp
 {
-    public const string AYAloe = "AYAloeCreamHigh";
+    private const string AYAloe = "AYAloeCreamHigh";
 
-    public const string AYScar = "AYScarCreamHigh";
+    private const string AYScar = "AYScarCreamHigh";
 
     private int ticksToHeal;
 
@@ -68,7 +68,7 @@ public class HediffComp_AYRegen : HediffComp
             {
                 switch (Def.defName)
                 {
-                    case "AYAloeCreamHigh":
+                    case AYAloe:
                     {
                         if (hediff.def == HediffDefOf.Burn)
                         {
@@ -77,7 +77,7 @@ public class HediffComp_AYRegen : HediffComp
 
                         break;
                     }
-                    case "AYScarCreamHigh":
+                    case AYScar:
                     {
                         if (hediff.IsPermanent() || hediff.def == HediffDefOf.Burn)
                         {

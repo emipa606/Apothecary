@@ -3,7 +3,7 @@ using Verse;
 
 namespace Apothecary;
 
-public class AYCureUtility
+public static class AYCureUtility
 {
     internal static bool ImmuneTo(Pawn pawn, HediffDef def, out List<string> Immunities)
     {

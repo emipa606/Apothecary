@@ -27,7 +27,7 @@ public class HediffComp_AYWakeAnasthetic : HediffComp
                 ? new float?(capacities.GetLevel(PawnCapacityDefOf.Consciousness))
                 : null;
             var num2 = 0.05f;
-            b = (num.GetValueOrDefault() > num2) & (num != null);
+            b = num.GetValueOrDefault() > num2 && num != null;
         }
 
         if (!b || !Pawn.IsHashIntervalTick(2500))

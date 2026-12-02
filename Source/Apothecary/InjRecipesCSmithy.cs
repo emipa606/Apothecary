@@ -5,7 +5,7 @@ using Verse;
 namespace Apothecary;
 
 [StaticConstructorOnStartup]
-public class InjRecipesCSmithy
+public static class InjRecipesCSmithy
 {
     private static void InjectRecipesCSmithy()
     {
@@ -20,12 +20,9 @@ public class InjRecipesCSmithy
 
         var allRecipes = source.AllRecipes;
         var destRCPs = dest.AllRecipes;
-        foreach (var sourceRCP in allRecipes)
+        foreach (var sourceRCP in allRecipes.Where(sourceRCP => !destRCPs.Contains(sourceRCP)))
         {
-            if (!destRCPs.Contains(sourceRCP))
-            {
-                thGadd.AddDistinct(sourceRCP);
-            }
+            thGadd.AddDistinct(sourceRCP);
         }
 
         var recipes = DefDatabase<RecipeDef>.AllDefsListForReading;

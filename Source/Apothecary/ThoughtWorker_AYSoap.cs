@@ -7,27 +7,32 @@ public class ThoughtWorker_AYSoap : ThoughtWorker
 {
     private readonly HediffDef AYHedCheckLavSoap = HediffDefAYSoaps.AYLavenderSoapHigh;
 
-    protected override ThoughtState CurrentSocialStateInternal(Pawn pawn, Pawn other)
+    protected override ThoughtState CurrentSocialStateInternal(Pawn p, Pawn otherPawn)
     {
-        if (!other.RaceProps.Humanlike || !RelationsUtility.PawnsKnowEachOther(pawn, other))
+        if (!otherPawn.RaceProps.Humanlike || !RelationsUtility.PawnsKnowEachOther(p, otherPawn))
         {
             return false;
         }
 
-        if (!pawn.health.capacities.CapableOf(PawnCapacityDefOf.Breathing))
+        if (!p.health.capacities.CapableOf(PawnCapacityDefOf.Breathing))
         {
             return false;
         }
 
-        if (other.health == null)
+        if (otherPawn.health == null)
         {
             return false;
         }
 
-        var health = other.health;
+        var health = otherPawn.health;
         var hediffSet = health?.hediffSet;
 
-        return hediffSet?.GetFirstHediffOfDef(AYHedCheckLavSoap) != null ? ThoughtState.ActiveAtStage(1) : false;
+        if (hediffSet?.GetFirstHediffOfDef(AYHedCheckLavSoap) != null)
+        {
+            return ThoughtState.ActiveAtStage(1);
+        }
+
+        return false;
     }
 
     [DefOf]
