@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeCharcoalToCharcoalBenches.label>Convertir le charbon de bois (mod Coal)</MakeCharcoalToCharcoalBenches.label>
+  <MakeCharcoalToCharcoalBenches.description>Fabriquer 25 morceaux de charbon de bois.</MakeCharcoalToCharcoalBenches.description>
+  <MakeCharcoalToCharcoalBenches.jobString>Fabrication de charbon de bois.</MakeCharcoalToCharcoalBenches.jobString>
+</LanguageData>

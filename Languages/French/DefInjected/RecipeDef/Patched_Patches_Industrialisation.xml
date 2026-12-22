@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeAYCharcoalFromIndEAF.label>Fabriquer du charbon de bois en grande quantité</MakeAYCharcoalFromIndEAF.label>
+  <MakeAYCharcoalFromIndEAF.description>Fabriquer 50 unités de charbon de bois.</MakeAYCharcoalFromIndEAF.description>
+  <MakeAYCharcoalFromIndEAF.jobString>Fabrication de charbon de bois</MakeAYCharcoalFromIndEAF.jobString>
+  <AYWDInd_DeepMineWDCoal.label>Extraire du charbon en profondeur</AYWDInd_DeepMineWDCoal.label>
+  <AYWDInd_DeepMineWDCoal.description>Extraire du charbon en profondeur [WD]</AYWDInd_DeepMineWDCoal.description>
+  <AYWDInd_DeepMineWDCoal.jobString>Extraction de charbon en profondeur.</AYWDInd_DeepMineWDCoal.jobString>
+  <AYMTInd_DeepMineWDCoal.label>Extraire du charbon en profondeur</AYMTInd_DeepMineWDCoal.label>
+  <AYMTInd_DeepMineWDCoal.description>Extraire du charbon en profondeur [MT]</AYMTInd_DeepMineWDCoal.description>
+  <AYMTInd_DeepMineWDCoal.jobString>Extraction de charbon en profondeur.</AYMTInd_DeepMineWDCoal.jobString>
+  <AYAMInd_DeepMineWDCoal.label>Extraire du charbon en profondeur</AYAMInd_DeepMineWDCoal.label>
+  <AYAMInd_DeepMineWDCoal.description>Extraire du charbon en profondeur [AM]</AYAMInd_DeepMineWDCoal.description>
+  <AYAMInd_DeepMineWDCoal.jobString>Extraction de charbon en profondeur.</AYAMInd_DeepMineWDCoal.jobString>
+</LanguageData>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ExtractSeed_AYAloeVera.label>extraire des boutures d'aloès vera</ExtractSeed_AYAloeVera.label>
+  <ExtractSeed_AYAloeVera.description>Extraire des boutures de l'aloès vera.</ExtractSeed_AYAloeVera.description>
+  <ExtractSeed_AYAloeVera.jobString>Extraction de boutures d'aloès vera.</ExtractSeed_AYAloeVera.jobString>
+  <ExtractSeed_AYBelladonna.label>extraire des graines de belladone</ExtractSeed_AYBelladonna.label>
+  <ExtractSeed_AYBelladonna.description>Extraire des graines de la belladone.</ExtractSeed_AYBelladonna.description>
+  <ExtractSeed_AYBelladonna.jobString>Extraction de graines de belladone.</ExtractSeed_AYBelladonna.jobString>
+  <ExtractSeed_AYCinchona.label>extraire des boutures de quinquina</ExtractSeed_AYCinchona.label>
+  <ExtractSeed_AYCinchona.description>Extraire des boutures du quinquina.</ExtractSeed_AYCinchona.description>
+  <ExtractSeed_AYCinchona.jobString>Extraction de boutures de quinquina.</ExtractSeed_AYCinchona.jobString>
+  <ExtractSeed_AYGarlic.label>extraire des bulbes d'ail</ExtractSeed_AYGarlic.label>
+  <ExtractSeed_AYGarlic.description>Extraire des bulbes de l'ail.</ExtractSeed_AYGarlic.description>
+  <ExtractSeed_AYGarlic.jobString>Extraction de bulbes d'ail.</ExtractSeed_AYGarlic.jobString>
+  <ExtractSeed_AYGingerRoot.label>extraire des racines de gingembre</ExtractSeed_AYGingerRoot.label>
+  <ExtractSeed_AYGingerRoot.description>Extraire des racines du gingembre.</ExtractSeed_AYGingerRoot.description>
+  <ExtractSeed_AYGingerRoot.jobString>Extraction de racines de gingembre.</ExtractSeed_AYGingerRoot.jobString>
+  <ExtractSeed_AYGinkgo.label>extraire des graines de ginkgo</ExtractSeed_AYGinkgo.label>
+  <ExtractSeed_AYGinkgo.description>Extraire des graines du ginkgo.</ExtractSeed_AYGinkgo.description>
+  <ExtractSeed_AYGinkgo.jobString>Extraction de graines de ginkgo.</ExtractSeed_AYGinkgo.jobString>
+  <ExtractSeed_AYGinseng.label>extraire des racines de ginseng</ExtractSeed_AYGinseng.label>
+  <ExtractSeed_AYGinseng.description>Extraire des racines du ginseng.</ExtractSeed_AYGinseng.description>
+  <ExtractSeed_AYGinseng.jobString>Extraction de racines de ginseng.</ExtractSeed_AYGinseng.jobString>
+  <ExtractSeed_AYKale.label>extraire des graines de chou frisé</ExtractSeed_AYKale.label>
+  <ExtractSeed_AYKale.description>Extraire des graines du chou frisé.</ExtractSeed_AYKale.description>
+  <ExtractSeed_AYKale.jobString>Extraction de graines de chou frisé.</ExtractSeed_AYKale.jobString>
+  <ExtractSeed_AYLavender.label>extraire des graines de lavande</ExtractSeed_AYLavender.label>
+  <ExtractSeed_AYLavender.description>Extraire des graines de la lavande.</ExtractSeed_AYLavender.description>
+  <ExtractSeed_AYLavender.jobString>Extraction de graines de lavande.</ExtractSeed_AYLavender.jobString>
+  <ExtractSeed_AYNettle.label>extraire des graines d'ortie</ExtractSeed_AYNettle.label>
+  <ExtractSeed_AYNettle.description>Extraire des graines de l'ortie.</ExtractSeed_AYNettle.description>
+  <ExtractSeed_AYNettle.jobString>Extraction de graines d'ortie.</ExtractSeed_AYNettle.jobString>
+  <ExtractSeed_AYStarAnise.label>extraire des graines d'anis étoilé</ExtractSeed_AYStarAnise.label>
+  <ExtractSeed_AYStarAnise.description>Extraire des graines de l'anis étoilé.</ExtractSeed_AYStarAnise.description>
+  <ExtractSeed_AYStarAnise.jobString>Extraction de graines d'anis étoilé.</ExtractSeed_AYStarAnise.jobString>
+  <ExtractSeed_AYStJohnsWort.label>extraire des graines de millepertuis</ExtractSeed_AYStJohnsWort.label>
+  <ExtractSeed_AYStJohnsWort.description>Extraire des graines du millepertuis.</ExtractSeed_AYStJohnsWort.description>
+  <ExtractSeed_AYStJohnsWort.jobString>Extraction de graines de millepertuis.</ExtractSeed_AYStJohnsWort.jobString>
+  <ExtractSeed_AYWhiteWillow.label>extraire des boutures de saule blanc</ExtractSeed_AYWhiteWillow.label>
+  <ExtractSeed_AYWhiteWillow.description>Extraire des boutures du saule blanc.</ExtractSeed_AYWhiteWillow.description>
+  <ExtractSeed_AYWhiteWillow.jobString>Extraction de boutures de saule blanc.</ExtractSeed_AYWhiteWillow.jobString>
+  <ExtractSeed_AYWormwood.label>extraire des boutures d'armoise absinthe</ExtractSeed_AYWormwood.label>
+  <ExtractSeed_AYWormwood.description>Extraire des boutures de l'armoise absinthe.</ExtractSeed_AYWormwood.description>
+  <ExtractSeed_AYWormwood.jobString>Extraction de boutures d'armoise absinthe.</ExtractSeed_AYWormwood.jobString>
+  <ExtractSeed_AYYarrow.label>extraire des graines d'achillée millefeuille</ExtractSeed_AYYarrow.label>
+  <ExtractSeed_AYYarrow.description>Extraire des graines de l'achillée millefeuille.</ExtractSeed_AYYarrow.description>
+  <ExtractSeed_AYYarrow.jobString>Extraction de graines d'achillée millefeuille.</ExtractSeed_AYYarrow.jobString>
+  <ExtractSeed_AYTurmericRoot.label>extraire des racines de curcuma</ExtractSeed_AYTurmericRoot.label>
+  <ExtractSeed_AYTurmericRoot.description>Extraire des racines du curcuma.</ExtractSeed_AYTurmericRoot.description>
+  <ExtractSeed_AYTurmericRoot.jobString>Extraction de racines de curcuma.</ExtractSeed_AYTurmericRoot.jobString>
+  <ExtractSeed_AYHenbaneSeed.label>extraire des graines de jusquiame</ExtractSeed_AYHenbaneSeed.label>
+  <ExtractSeed_AYHenbaneSeed.description>Extraire des graines de la jusquiame.</ExtractSeed_AYHenbaneSeed.description>
+  <ExtractSeed_AYHenbaneSeed.jobString>Extraction de graines de jusquiame.</ExtractSeed_AYHenbaneSeed.jobString>
+</LanguageData>
