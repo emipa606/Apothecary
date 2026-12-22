@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AYAshScraps_Bucket.label>Seau (cendres / déchets végétaux)</AYAshScraps_Bucket.label>
+  <AYAshScraps_Bucket.description>Un seau rempli de cendres de bois et de déchets végétaux. Peut être jeté là où poussent des arbres pour améliorer légèrement leur croissance, éliminer le mildiou des plantes et empêcher les incendies de prendre.</AYAshScraps_Bucket.description>
+  <AYAshScraps_Bucket.verbs.Verb_ShootOneUse.label>Seau (cendres / déchets)</AYAshScraps_Bucket.verbs.Verb_ShootOneUse.label>
+  <Bullet_AYAshScrap.label>Cendres / déchets végétaux</Bullet_AYAshScrap.label>
+</LanguageData>

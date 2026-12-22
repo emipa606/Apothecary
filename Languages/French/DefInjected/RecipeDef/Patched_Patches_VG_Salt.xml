@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RefineAYSaltToVGSalt.label>Raffiner le sel gemme grossier en morceaux de sel</RefineAYSaltToVGSalt.label>
+  <RefineAYSaltToVGSalt.description>Raffiner le sel gemme grossier en morceaux de sel (VG).</RefineAYSaltToVGSalt.description>
+  <RefineAYSaltToVGSalt.jobString>Raffinage du sel.</RefineAYSaltToVGSalt.jobString>
+</LanguageData>

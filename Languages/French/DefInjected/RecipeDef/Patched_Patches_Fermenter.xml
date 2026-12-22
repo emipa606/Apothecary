@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_AYFRMT_CornOil.label>fabriquer de l'huile de maïs</Make_AYFRMT_CornOil.label>
+  <Make_AYFRMT_CornOil.description>Fabriquer 5 unités d'huile de maïs.</Make_AYFRMT_CornOil.description>
+  <Make_AYFRMT_CornOil.jobString>Fabrication d'huile de maïs.</Make_AYFRMT_CornOil.jobString>
+  <Make_AYFRMT_OliveOil.label>fabriquer de l'huile d'olive</Make_AYFRMT_OliveOil.label>
+  <Make_AYFRMT_OliveOil.description>Fabriquer 5 unités d'huile d'olive.</Make_AYFRMT_OliveOil.description>
+  <Make_AYFRMT_OliveOil.jobString>Fabrication d'huile d'olive.</Make_AYFRMT_OliveOil.jobString>
+  <Make_AYFRMT_SesameOil.label>fabriquer de l'huile de sésame</Make_AYFRMT_SesameOil.label>
+  <Make_AYFRMT_SesameOil.description>Fabriquer 5 unités d'huile de sésame.</Make_AYFRMT_SesameOil.description>
+  <Make_AYFRMT_SesameOil.jobString>Fabrication d'huile de sésame.</Make_AYFRMT_SesameOil.jobString>
+  <Make_AYFRMT_SunflowerOil.label>fabriquer de l'huile de tournesol</Make_AYFRMT_SunflowerOil.label>
+  <Make_AYFRMT_SunflowerOil.description>Fabriquer 5 unités d'huile de tournesol.</Make_AYFRMT_SunflowerOil.description>
+  <Make_AYFRMT_SunflowerOil.jobString>Fabrication d'huile de tournesol.</Make_AYFRMT_SunflowerOil.jobString>
+</LanguageData>
